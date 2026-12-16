@@ -1,0 +1,15 @@
+# Notas fiscais reais e anexos: não versionar
+*.xml
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Mapa real de clientes (modelo: skills/emissao-nfse-whatsapp/templates/mapa-clientes.exemplo.md)
+**/mapa-clientes.md
+!**/templates/mapa-clientes.exemplo.md
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
