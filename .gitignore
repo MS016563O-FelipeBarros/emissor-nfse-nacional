@@ -5,9 +5,8 @@
 *.jpg
 *.jpeg
 
-# Mapa real de clientes (modelo: skills/emissao-nfse-whatsapp/templates/mapa-clientes.exemplo.md)
+# Mapa real de clientes (criado no computador de quem usa; nunca publicar)
 **/mapa-clientes.md
-!**/templates/mapa-clientes.exemplo.md
 
 # Sistema
 .DS_Store

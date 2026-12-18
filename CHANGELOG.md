@@ -1,5 +1,22 @@
 # Changelog
 
+## [2026-12-17.3] - 2026-12-18
+Skill nova, num arquivo só, e repositório reorganizado por passos.
+
+### Alterado
+- A skill virou um arquivo único (`SKILL.md`): emissão, validador de CNAE, os dois canais do WhatsApp (app de computador e WhatsApp Web) e os prompts.
+- Instalação mais simples: anexar o `SKILL.md` no chat do Claude, que grava a skill sozinho.
+- Repositório organizado em `baixar/`, `passo-a-passo/`, `prompts/` e `skill/`, com a página inicial em 5 passos.
+
+### Adicionado
+- Perfis de uso: contador (emite pelos clientes) e profissional (emite as próprias notas).
+- Validador de CNAE: confere se o serviço cabe no CNPJ antes de emitir.
+- Leitura do WhatsApp instalado no computador, além do WhatsApp Web.
+- Devolução do PDF no WhatsApp e cancelamento de nota, sempre com o "sim" da pessoa.
+
+### Removido
+- As pastas `docs/`, `exemplos/`, `skills/` e os prompts da versão 3.x. Continuam no histórico do Git.
+
 ## [3.1.0] - 2026-12-15
 Publicação no GitHub.
 
